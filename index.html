@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tuff</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <aside>
+        <button type="button" onclick="a()">Pokaż 1 diva</button> <br>
+        <button type="button" onclick="b()">Pokaż 2 diva</button> <br>
+        <button type="button" onclick="c()">Pokaż 2 diva</button> <br>
+    </aside>
+
+
+    <main>
+        <div id="div1"></div>
+        <div id="div2"></div>
+        <div id="div3"></div>
+    </main>
+
+     <script>
+        function a() {
+            document.getElementById("div1").style.visibility="visible"
+        }
+               
+        function b() {
+            document.getElementById("div2").style.visibility="visible"
+        }  
+              function c() {
+            document.getElementById("div3").style.visibility="visible"
+        }
+     </script>
+</body>
+</html>
